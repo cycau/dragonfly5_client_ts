@@ -1,0 +1,43 @@
+{
+  "name": "@cycau/dragonfly5-client",
+  "version": "1.0.0",
+  "description": "Dragonfly5 サーバーに HTTP 経由で接続し、RDB 操作（Query / Execute / Transaction）を行う TypeScript クライアントライブラリ",
+  "license": "Apache-2.0",
+  "main": "dist/rdb/index.js",
+  "types": "dist/rdb/index.d.ts",
+  "exports": {
+    "./rdb": {
+      "types": "./dist/rdb/index.d.ts",
+      "require": "./dist/rdb/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "scripts": {
+    "build": "tsc",
+    "prepare": "npm run build"
+  },
+  "dependencies": {
+    "decimal.js": "^10.5.0",
+    "js-yaml": "^4.1.0",
+    "nanoid": "^5.1.0"
+  },
+  "devDependencies": {
+    "@types/js-yaml": "^4.0.9",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  },
+  "keywords": [
+    "dragonfly5",
+    "rdb",
+    "database",
+    "client",
+    "sql"
+  ]
+}
